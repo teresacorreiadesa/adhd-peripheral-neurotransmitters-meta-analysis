@@ -1,5 +1,3 @@
-# Peripheral catecholamines, serotonin, and their metabolites in ADHD: a systematic review and meta-analysis
-
 Code repository for: 
 > Correia-de-Sá, T., Amorim, R., Pinto, S., Costa, CFFA., Sousa-Pinto, B., Sampaio-Maia, B., Ferreira-Gomes, J. Peripheral catecholamines, serotonin, and their metabolites in ADHD: a systematic review and meta-analysis. *Translational Psychiatry* (under review).
 
@@ -62,9 +60,7 @@ The analysis included 34 studies and 3,207 participants. No consistent group dif
 ### Requirements
 
 - R 4.5.2
-- Package dependencies are managed with [`renv`](https://rstudio.github.io/renv/). All required packages and versions are recorded in `renv.lock`.
-
-Key packages: `meta`, `dmetar`, `metafor`, `tidyverse`, `ggplot2`, `cowplot`, `readxl`, `writexl`, `pdftools`, `magick`, `ggnewscale`, `here`.
+- Package dependencies are managed with [renv](https://rstudio.github.io/renv/). All required packages and versions are recorded in `renv.lock`. To restore the exact package environment used in the analysis:
 
 ### Steps
 
@@ -86,6 +82,8 @@ Key packages: `meta`, `dmetar`, `metafor`, `tidyverse`, `ggplot2`, `cowplot`, `r
    ```
 
    All outputs are written automatically to the `outputs/` directory.
+
+Key packages: `meta`, `dmetar`, `metafor`, `tidyverse`, `ggplot2`, `cowplot`, `readxl`, `writexl`, `pdftools`, `magick`, `ggnewscale`, `here`.
 
 > **Note:** Some steps (PDF rendering via `magick` and `pdftools`) may require system-level dependencies ([Poppler](https://poppler.freedesktop.org/), [ImageMagick](https://imagemagick.org/)). Installation instructions vary by OS.
 
