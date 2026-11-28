@@ -1,3 +1,5 @@
+# Peripheral catecholamines, serotonin, and their metabolites in ADHD: a systematic review and meta-analysis
+
 Code repository for: 
 > Correia-de-Sá, T., Amorim, R., Pinto, S., Costa, CFFA., Sousa-Pinto, B., Sampaio-Maia, B., Ferreira-Gomes, J. Peripheral catecholamines, serotonin, and their metabolites in ADHD: a systematic review and meta-analysis. *Translational Psychiatry* (under review).
 
@@ -87,7 +89,14 @@ Key packages: `meta`, `dmetar`, `metafor`, `tidyverse`, `ggplot2`, `cowplot`, `r
 
 > **Note:** Some steps (PDF rendering via `magick` and `pdftools`) may require system-level dependencies ([Poppler](https://poppler.freedesktop.org/), [ImageMagick](https://imagemagick.org/)). Installation instructions vary by OS.
 
+## Citation
+ 
+If you use this code, please cite the paper above. A DOI will be added here upon publication.
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+This code is released under the [MIT License](LICENSE).
+
+## Contact
+
+Teresa Correia-de-Sá — for data access requests or correspondence regarding the analysis, open an issue or contact via the corresponding author details provided in the manuscript.
